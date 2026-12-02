@@ -1,0 +1,6 @@
+{
+  "name": "branch-indicator",
+  "version": "0.1.0",
+  "description": "Shows the current git branch above the prompt, in red on main/master",
+  "types": "./types/index.d.ts"
+}
